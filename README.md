@@ -45,3 +45,5 @@ All tests are executed in a **controlled lab setup**.
 - Parrot (linux)
 - Monitor mode–capable wireless adapter
 
+
+YouTube link : https://youtu.be/d5dI9RHXEAE?si=Sw2hyRNpD14ExYlu
